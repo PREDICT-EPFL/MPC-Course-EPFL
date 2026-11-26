@@ -102,6 +102,12 @@ pip-log.txt
 !programming_exercises/exercise8_explicit_mpc/ex8_sol_explicit_mpc.ipynb
 !programming_exercises/exercise9_nmpc/ex9_nmpc.ipynb
 !programming_exercises/exercise9_nmpc/ex9_sol_nmpc.ipynb
+!programming_exercises/exercise10_autodiff_and_diffopt/ex10a_jacobians.ipynb
+!programming_exercises/exercise10_autodiff_and_diffopt/ex10a_sol_jacobians.ipynb
+!programming_exercises/exercise10_autodiff_and_diffopt/ex10b_differentiable_qp.ipynb
+!programming_exercises/exercise10_autodiff_and_diffopt/ex10b_sol_differentiable_qp.ipynb
+!programming_exercises/exercise10_autodiff_and_diffopt/ex10c_differentiable_mpc.ipynb
+
 
 # LaTeX build files of the written exercises
 written_exercises/build/
