@@ -1,0 +1,709 @@
+{
+  "configById": {
+    "StateTransitions!loop": {
+      "paths": [
+        {
+          "value": "/filter.loop",
+          "timestampMethod": "receiveTime",
+          "label": "loop",
+          "customStates": {
+            "type": "discrete",
+            "states": [
+              {
+                "value": "off",
+                "label": "off",
+                "color": "#999999"
+              },
+              {
+                "value": "idle",
+                "label": "idle",
+                "color": "#999999"
+              },
+              {
+                "value": "ok",
+                "label": "ok",
+                "color": "#33d959"
+              },
+              {
+                "value": "backup",
+                "label": "backup",
+                "color": "#9959f2"
+              },
+              {
+                "value": "no safe plan",
+                "label": "no safe plan",
+                "color": "#f2d91a"
+              },
+              {
+                "value": "crash",
+                "label": "crash",
+                "color": "#e52626"
+              }
+            ]
+          }
+        }
+      ],
+      "isSynced": true,
+      "showLegend": false,
+      "foxglovePanelTitle": "Filter state"
+    },
+    "Plot!hitch": {
+      "title": "Hitch angle (deg)",
+      "paths": [
+        {
+          "value": "/margins.jackknife_lo_deg",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "label": "\u2212\u03c6_J",
+          "color": "#e52626"
+        },
+        {
+          "value": "/margins.jackknife_hi_deg",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "label": "+\u03c6_J",
+          "color": "#e52626"
+        },
+        {
+          "value": "/tube.phi1_lo_deg",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "label": "tube low",
+          "color": "#1fbfa0"
+        },
+        {
+          "value": "/tube.phi1_hi_deg",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "label": "tube high",
+          "color": "#1fbfa0"
+        },
+        {
+          "value": "/tube.phi1_nominal_deg",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "label": "tube nominal",
+          "color": "#1fbfa0"
+        },
+        {
+          "value": "/state.phi1_deg",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "label": "\u03c6\u2081",
+          "color": "#408cf2"
+        }
+      ],
+      "showLegend": false,
+      "legendDisplay": "floating",
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "isSynced": true,
+      "xAxisVal": "timestamp",
+      "foxglovePanelTitle": "Hitch angle (deg)",
+      "minYValue": -65.0,
+      "maxYValue": 65.0
+    },
+    "Plot!steering": {
+      "title": "Steering (deg)",
+      "paths": [
+        {
+          "value": "/input.delta_driver_deg",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "label": "asked",
+          "color": "#999999"
+        },
+        {
+          "value": "/input.delta_deg",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "label": "applied",
+          "color": "#408cf2"
+        }
+      ],
+      "showLegend": false,
+      "legendDisplay": "floating",
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "isSynced": true,
+      "xAxisVal": "timestamp",
+      "foxglovePanelTitle": "Steering (deg)",
+      "minYValue": -35.0,
+      "maxYValue": 35.0
+    },
+    "Plot!solver": {
+      "title": "Solve time (ms)",
+      "paths": [
+        {
+          "value": "/filter.solve_time_ms",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "label": "solve time",
+          "color": "#408cf2"
+        }
+      ],
+      "showLegend": false,
+      "legendDisplay": "floating",
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "isSynced": true,
+      "xAxisVal": "timestamp",
+      "foxglovePanelTitle": "Solve time (ms)",
+      "minYValue": 0.0
+    },
+    "Plot!margins": {
+      "title": "Wall clearance (m)",
+      "paths": [
+        {
+          "value": "/margins.wall_m",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "label": "clearance",
+          "color": "#408cf2"
+        }
+      ],
+      "showLegend": false,
+      "legendDisplay": "floating",
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "isSynced": true,
+      "xAxisVal": "timestamp",
+      "foxglovePanelTitle": "Wall clearance (m)",
+      "minYValue": 0.0,
+      "maxYValue": 5.0
+    },
+    "Truck Controls.Drive!drive": {
+      "topic": "/joystick",
+      "freq": 20,
+      "speed_max": 2.0,
+      "steering_max": 0.6108652381980153,
+      "buttons": [
+        {
+          "service": "/reset",
+          "label": "reset",
+          "color": "#ff0087"
+        }
+      ],
+      "status": false,
+      "foxglovePanelTitle": "Drive"
+    },
+    "3D!scene": {
+      "cameraState": {
+        "perspective": false,
+        "distance": 45.0,
+        "phi": 0.5,
+        "thetaOffset": 90.0,
+        "targetOffset": [
+          0,
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "targetOrientation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "fovy": 45,
+        "near": 0.5,
+        "far": 5000
+      },
+      "followMode": "follow-position",
+      "followTf": "truck",
+      "fixedFrame": "world",
+      "scene": {
+        "backgroundColor": "#15161a"
+      },
+      "transforms": {
+        "frame:world": {
+          "visible": false
+        },
+        "frame:truck": {
+          "visible": false
+        },
+        "frame:trailer1": {
+          "visible": false
+        },
+        "frame:trailer2": {
+          "visible": false
+        }
+      },
+      "topics": {
+        "/scene": {
+          "visible": true
+        }
+      },
+      "layers": {
+        "grid": {
+          "visible": false,
+          "layerId": "foxglove.Grid"
+        }
+      }
+    },
+    "3D!driver": {
+      "cameraState": {
+        "perspective": true,
+        "distance": 24.09,
+        "phi": 83.8,
+        "thetaOffset": 90.0,
+        "targetOffset": [
+          31.0,
+          0.55,
+          0.0
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "targetOrientation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "fovy": 55,
+        "near": 0.1,
+        "far": 5000
+      },
+      "followMode": "follow-pose",
+      "followTf": "truck",
+      "fixedFrame": "world",
+      "scene": {
+        "backgroundColor": "#9db4c8"
+      },
+      "transforms": {
+        "frame:world": {
+          "visible": false
+        },
+        "frame:truck": {
+          "visible": false
+        },
+        "frame:trailer1": {
+          "visible": false
+        },
+        "frame:trailer2": {
+          "visible": false
+        }
+      },
+      "topics": {
+        "/scene": {
+          "visible": true
+        },
+        "/hud": {
+          "visible": true
+        }
+      },
+      "layers": {
+        "grid": {
+          "visible": false,
+          "layerId": "foxglove.Grid"
+        }
+      },
+      "foxglovePanelTitle": "Driver's view"
+    },
+    "3D!mirror-left": {
+      "cameraState": {
+        "perspective": true,
+        "distance": 26.44,
+        "phi": 84.14,
+        "thetaOffset": -90.65,
+        "targetOffset": [
+          -20.0,
+          1.6,
+          0.0
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "targetOrientation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "fovy": 40,
+        "near": 0.1,
+        "far": 5000
+      },
+      "followMode": "follow-pose",
+      "followTf": "truck",
+      "fixedFrame": "world",
+      "scene": {
+        "backgroundColor": "#9db4c8"
+      },
+      "transforms": {
+        "frame:world": {
+          "visible": false
+        },
+        "frame:truck": {
+          "visible": false
+        },
+        "frame:trailer1": {
+          "visible": false
+        },
+        "frame:trailer2": {
+          "visible": false
+        }
+      },
+      "topics": {
+        "/scene": {
+          "visible": true
+        }
+      },
+      "layers": {
+        "grid": {
+          "visible": false,
+          "layerId": "foxglove.Grid"
+        }
+      },
+      "foxglovePanelTitle": "Left mirror"
+    },
+    "3D!mirror-right": {
+      "cameraState": {
+        "perspective": true,
+        "distance": 26.44,
+        "phi": 84.14,
+        "thetaOffset": -89.35,
+        "targetOffset": [
+          -20.0,
+          -1.6,
+          0.0
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "targetOrientation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "fovy": 40,
+        "near": 0.1,
+        "far": 5000
+      },
+      "followMode": "follow-pose",
+      "followTf": "truck",
+      "fixedFrame": "world",
+      "scene": {
+        "backgroundColor": "#9db4c8"
+      },
+      "transforms": {
+        "frame:world": {
+          "visible": false
+        },
+        "frame:truck": {
+          "visible": false
+        },
+        "frame:trailer1": {
+          "visible": false
+        },
+        "frame:trailer2": {
+          "visible": false
+        }
+      },
+      "topics": {
+        "/scene": {
+          "visible": true
+        }
+      },
+      "layers": {
+        "grid": {
+          "visible": false,
+          "layerId": "foxglove.Grid"
+        }
+      },
+      "foxglovePanelTitle": "Right mirror"
+    },
+    "Gauge!speed": {
+      "path": "/game.speed_kmh",
+      "minValue": 0.0,
+      "maxValue": 8.0,
+      "colorMode": "colormap",
+      "colorMap": "red-yellow-green",
+      "gradient": [
+        "#0000ff",
+        "#ff00ff"
+      ],
+      "reverse": true,
+      "foxglovePanelTitle": "Speed (km/h)"
+    },
+    "Gauge!hitch-gauge": {
+      "path": "/game.hitch_deg",
+      "minValue": 0.0,
+      "maxValue": 60.0,
+      "colorMode": "colormap",
+      "colorMap": "red-yellow-green",
+      "gradient": [
+        "#0000ff",
+        "#ff00ff"
+      ],
+      "reverse": true,
+      "foxglovePanelTitle": "Hitch angle (deg)"
+    },
+    "Indicator!game-state": {
+      "path": "/game.state",
+      "style": "background",
+      "fallbackColor": "#3a3b40",
+      "fallbackLabel": "",
+      "rules": [
+        {
+          "operator": "=",
+          "rawValue": "driving",
+          "color": "#3a3b40",
+          "label": "driving"
+        },
+        {
+          "operator": "=",
+          "rawValue": "parked",
+          "color": "#08ca35",
+          "label": "parked"
+        },
+        {
+          "operator": "=",
+          "rawValue": "crashed",
+          "color": "#e5262a",
+          "label": "crashed"
+        },
+        {
+          "operator": "=",
+          "rawValue": "wrong dock",
+          "color": "#f0c419",
+          "label": "wrong dock"
+        }
+      ],
+      "foxglovePanelTitle": "Job"
+    },
+    "Indicator!game-dock": {
+      "path": "/game.dock",
+      "style": "background",
+      "fallbackColor": "#3a3b40",
+      "fallbackLabel": "no lane",
+      "rules": [
+        {
+          "operator": "=",
+          "rawValue": "1",
+          "color": "#3a3b40",
+          "label": "dock 1"
+        },
+        {
+          "operator": "=",
+          "rawValue": "2",
+          "color": "#3a3b40",
+          "label": "dock 2"
+        },
+        {
+          "operator": "=",
+          "rawValue": "3",
+          "color": "#3a3b40",
+          "label": "dock 3"
+        },
+        {
+          "operator": "=",
+          "rawValue": "4",
+          "color": "#3a3b40",
+          "label": "dock 4"
+        }
+      ],
+      "foxglovePanelTitle": "Lane"
+    },
+    "Indicator!game-engaged": {
+      "path": "/game.engaged",
+      "style": "background",
+      "fallbackColor": "#3a3b40",
+      "fallbackLabel": "free",
+      "rules": [
+        {
+          "operator": "=",
+          "rawValue": "true",
+          "color": "#ff8c1a",
+          "label": "engaged"
+        }
+      ],
+      "foxglovePanelTitle": "Instructor"
+    },
+    "3D!yard": {
+      "cameraState": {
+        "perspective": false,
+        "distance": 60.0,
+        "phi": 0.5,
+        "thetaOffset": 0.0,
+        "targetOffset": [
+          0,
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "targetOrientation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "fovy": 45,
+        "near": 0.5,
+        "far": 5000
+      },
+      "followMode": "follow-position",
+      "followTf": "truck",
+      "fixedFrame": "world",
+      "scene": {
+        "backgroundColor": "#15161a"
+      },
+      "transforms": {
+        "frame:world": {
+          "visible": false
+        },
+        "frame:truck": {
+          "visible": false
+        },
+        "frame:trailer1": {
+          "visible": false
+        },
+        "frame:trailer2": {
+          "visible": false
+        }
+      },
+      "topics": {
+        "/scene": {
+          "visible": true
+        }
+      },
+      "layers": {
+        "grid": {
+          "visible": false,
+          "layerId": "foxglove.Grid"
+        }
+      },
+      "foxglovePanelTitle": "Yard (north up)"
+    },
+    "Truck Controls.Drive!drive-game": {
+      "topic": "/joystick",
+      "freq": 20,
+      "speed_max": 2.0,
+      "steering_max": 0.6108652381980153,
+      "buttons": [
+        {
+          "service": "/reset",
+          "label": "reset",
+          "color": "#ff0087"
+        },
+        {
+          "service": "/game/next",
+          "label": "next job",
+          "color": "#f0c419"
+        }
+      ],
+      "status": true,
+      "foxglovePanelTitle": "Drive"
+    },
+    "Tab!tabs": {
+      "activeTabIdx": 0,
+      "tabs": [
+        {
+          "title": "Safety filter",
+          "layout": {
+            "first": "3D!scene",
+            "second": {
+              "first": "Plot!steering",
+              "second": {
+                "first": "Plot!hitch",
+                "second": {
+                  "first": "Truck Controls.Drive!drive",
+                  "second": {
+                    "first": "Plot!solver",
+                    "second": {
+                      "first": "Plot!margins",
+                      "second": "StateTransitions!loop",
+                      "direction": "column",
+                      "splitPercentage": 59.0
+                    },
+                    "direction": "column",
+                    "splitPercentage": 42.0
+                  },
+                  "direction": "row",
+                  "splitPercentage": 53.0
+                },
+                "direction": "column",
+                "splitPercentage": 36.0
+              },
+              "direction": "column",
+              "splitPercentage": 23.0
+            },
+            "direction": "row",
+            "splitPercentage": 30.0
+          }
+        },
+        {
+          "title": "Ecublens Truck Simulator",
+          "layout": {
+            "first": {
+              "first": "3D!mirror-left",
+              "second": {
+                "first": "3D!driver",
+                "second": "3D!mirror-right",
+                "direction": "row",
+                "splitPercentage": 66.66666666666667
+              },
+              "direction": "row",
+              "splitPercentage": 25.0
+            },
+            "second": {
+              "first": "Truck Controls.Drive!drive-game",
+              "second": {
+                "first": {
+                  "first": "Gauge!speed",
+                  "second": "Gauge!hitch-gauge",
+                  "direction": "column",
+                  "splitPercentage": 50.0
+                },
+                "second": {
+                  "first": {
+                    "first": "Indicator!game-state",
+                    "second": {
+                      "first": "Indicator!game-dock",
+                      "second": "Indicator!game-engaged",
+                      "direction": "column",
+                      "splitPercentage": 50.0
+                    },
+                    "direction": "column",
+                    "splitPercentage": 33.333333333333336
+                  },
+                  "second": "3D!yard",
+                  "direction": "row",
+                  "splitPercentage": 26.0
+                },
+                "direction": "row",
+                "splitPercentage": 20.634920634920636
+              },
+              "direction": "row",
+              "splitPercentage": 37.0
+            },
+            "direction": "column",
+            "splitPercentage": 58.0
+          }
+        }
+      ]
+    }
+  },
+  "globalVariables": {},
+  "userNodes": {},
+  "playbackConfig": {
+    "speed": 1
+  },
+  "layout": "Tab!tabs"
+}

@@ -9,7 +9,7 @@ jupyter
 ipympl
 --extra-index-url https://download.pytorch.org/whl/cpu
 torch>=2.2,<3
-piqp>=0.8.0
+piqp>=0.8.1
 cvxpy
 foxglove-sdk
 mcap

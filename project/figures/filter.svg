@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="330" viewBox="0 0 820 330" font-family="Helvetica, Arial, sans-serif">
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#6b7280" stroke-width="1.6"/></marker>
+  <marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#374151"/></marker>
+  <style>
+    .block { fill: #ede9fe; stroke: #6d28d9; stroke-width: 1.6; }
+    .flow { stroke: #374151; stroke-width: 1.8; }
+    .signal { fill: #111827; font-size: 20px; font-style: italic; }
+    .dashed { fill: none; stroke: #6b7280; stroke-width: 1.4; stroke-dasharray: 8 6; }
+    .bg { fill: #ffffff; stroke: #d0d7de; }
+    .axis { stroke: #9ca3af; stroke-width: 1.2; stroke-dasharray: 6 5; }
+    .axislbl { fill: #6b7280; font-size: 15px; font-style: italic; }
+    .trailer { fill: #e5e7eb; stroke: #4b5563; stroke-width: 1.6; }
+    .truck { fill: #dbeafe; stroke: #1e40af; stroke-width: 1.6; }
+    .cab { fill: #93c5fd; stroke: #1e40af; stroke-width: 1.6; }
+    .drawbar { stroke: #4b5563; stroke-width: 4; }
+    .wheel { fill: #1f2937; }
+    .centre { stroke: #374151; stroke-width: 1; stroke-dasharray: 8 3 2 3; }
+    .axle { fill: #111827; }
+    .hitch { fill: #dc2626; stroke: #ffffff; stroke-width: 1.5; }
+    .sector { fill: #7c3aed; fill-opacity: 0.18; }
+    .ang { fill: none; stroke: #7c3aed; stroke-width: 1.7; }
+    .angle { fill: #6d28d9; font-size: 20px; font-style: italic; }
+    .dim { stroke: #6b7280; stroke-width: 1; }
+    .dimlbl { fill: #374151; font-size: 16px; font-style: italic; }
+    .sub { font-size: 12px; }
+    .name { fill: #111827; font-size: 18px; font-weight: bold; }
+    .lbl { fill: #111827; font-size: 14px; }
+    .small { fill: #4b5563; font-size: 12.5px; }
+    .leader { stroke: #6b7280; stroke-width: 0.9; }
+  </style>
+</defs>
+<rect x="0.5" y="0.5" width="819" height="329" rx="10" class="bg"/>
+<rect x="25" y="115" width="770" height="200" rx="8" class="dashed"/>
+<rect x="270" y="20" width="280" height="80" rx="8" class="trailer"/>
+<text x="410.0" y="67.0" class="name" text-anchor="middle">blackbox controller</text>
+<rect x="70" y="170" width="220" height="80" rx="8" class="truck"/>
+<text x="180.0" y="204.0" class="name" text-anchor="middle">system</text>
+<text x="180.0" y="230.0" class="signal" text-anchor="middle">f(x, u)</text>
+<rect x="470" y="170" width="280" height="80" rx="8" class="block"/>
+<text x="610.0" y="204.0" class="name" text-anchor="middle">safety filter</text>
+<text x="610.0" y="230.0" class="signal" text-anchor="middle">π<tspan class='sub' dy='4'>S</tspan><tspan dy='-4'>(x, u</tspan><tspan class='sub' dy='4'>D</tspan><tspan dy='-4'>)</tspan></text>
+<polyline points="180.0,170 180.0,60.0 268,60.0" class="flow" fill="none" marker-end="url(#head)"/>
+<polyline points="180.0,140 610.0,140 610.0,168" class="flow" fill="none" marker-end="url(#head)"/>
+<circle cx="180.0" cy="140" r="3.5" class="axle"/>
+<text x="170.0" y="92.0" class="signal" text-anchor="end">x</text>
+<polyline points="550,60.0 775,60.0 775,210.0 752,210.0" class="flow" fill="none" marker-end="url(#head)"/>
+<text x="785" y="92.0" class="signal">u<tspan class='sub' dy='4'>D</tspan></text>
+<line x1="470" y1="210.0" x2="292" y2="210.0" class="flow" marker-end="url(#head)"/>
+<text x="380.0" y="200.0" class="signal" text-anchor="middle">u</text>
+<text x="780" y="300" text-anchor="end"><tspan class="name">safe system</tspan><tspan class="signal" dx="10">f(x, π<tspan class='sub' dy='4'>S</tspan><tspan dy='-4'>(x, u</tspan><tspan class='sub' dy='4'>D</tspan><tspan dy='-4'>)</tspan>)</tspan></text>
+</svg>

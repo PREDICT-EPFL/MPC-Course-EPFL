@@ -1,0 +1,34 @@
+# The dependencies come from the course environment (../locked-requirements.txt), so
+# `pip install -e .` adds the package and these commands to it, and nothing else. The
+# generated files' generators are TA-only and run as `python -m tsf.scripts.make_*`.
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tsf"
+version = "0.1.0"
+description = "A predictive safety filter for a reversing truck with trailers (MPC course project)"
+requires-python = ">=3.12"
+
+[project.scripts]
+tsf_play = "tsf.scripts.play:main"
+tsf_benchmark = "tsf.scripts.benchmark:main"
+tsf_model_experiments = "tsf.scripts.model_experiments:main"
+tsf_make_submission = "tsf.scripts.make_submission:main"
+
+[tool.setuptools.packages.find]
+include = ["tsf*"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["reference_report"]  # throwaway scripts that regenerate the reference report
+
+[tool.ruff.lint.isort]
+known-third-party = ["foxglove"]  # the top-level foxglove/ folder is not the foxglove package
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"  # show each test and its result
+filterwarnings = ["ignore:`(distance_matrix|minkowski_distance|minkowski_distance_p)` is deprecated:DeprecationWarning"]

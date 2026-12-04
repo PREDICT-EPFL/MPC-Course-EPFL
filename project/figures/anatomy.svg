@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="551" viewBox="0 0 820 551" font-family="Helvetica, Arial, sans-serif">
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#6b7280" stroke-width="1.6"/></marker>
+  <style>
+    .bg { fill: #ffffff; stroke: #d0d7de; }
+    .axis { stroke: #9ca3af; stroke-width: 1.2; stroke-dasharray: 6 5; }
+    .axislbl { fill: #6b7280; font-size: 15px; font-style: italic; }
+    .trailer { fill: #e5e7eb; stroke: #4b5563; stroke-width: 1.6; }
+    .truck { fill: #dbeafe; stroke: #1e40af; stroke-width: 1.6; }
+    .cab { fill: #93c5fd; stroke: #1e40af; stroke-width: 1.6; }
+    .drawbar { stroke: #4b5563; stroke-width: 4; }
+    .wheel { fill: #1f2937; }
+    .centre { stroke: #374151; stroke-width: 1; stroke-dasharray: 8 3 2 3; }
+    .axle { fill: #111827; }
+    .hitch { fill: #dc2626; stroke: #ffffff; stroke-width: 1.5; }
+    .sector { fill: #7c3aed; fill-opacity: 0.18; }
+    .ang { fill: none; stroke: #7c3aed; stroke-width: 1.7; }
+    .angle { fill: #6d28d9; font-size: 20px; font-style: italic; }
+    .dim { stroke: #6b7280; stroke-width: 1; }
+    .dimlbl { fill: #374151; font-size: 16px; font-style: italic; }
+    .sub { font-size: 12px; }
+    .name { fill: #111827; font-size: 18px; font-weight: bold; }
+    .lbl { fill: #111827; font-size: 14px; }
+    .small { fill: #4b5563; font-size: 12.5px; }
+    .leader { stroke: #6b7280; stroke-width: 0.9; }
+  </style>
+</defs>
+<rect x="0.5" y="0.5" width="819" height="550" rx="10" class="bg"/>
+<line x1="30.0" y1="423.7" x2="770.3" y2="423.7" class="axis"/>
+<text x="767.8" y="415.7" class="axislbl" text-anchor="end">corridor axis</text>
+<polygon points="366.3,325.9 398.2,444.9 112.6,521.5 80.7,402.5" class="trailer"/>
+<line x1="382.3" y1="385.4" x2="453.7" y2="366.3" class="drawbar"/>
+<polygon points="248.7,363.1 253.6,381.1 206.0,393.9 201.1,375.8" class="wheel"/>
+<polygon points="273.0,453.5 277.8,471.6 230.2,484.4 225.4,466.3" class="wheel"/>
+<polygon points="702.9,30.0 790.0,117.1 497.3,409.9 410.1,322.7" class="truck"/>
+<polygon points="702.9,30.0 790.0,117.1 713.3,193.8 626.2,106.7" class="cab"/>
+<polygon points="483.7,256.9 496.9,270.1 462.1,305.0 448.8,291.7" class="wheel"/>
+<polygon points="664.2,62.9 681.8,69.3 664.9,115.6 647.3,109.2" class="wheel"/>
+<polygon points="549.9,323.1 563.1,336.3 528.3,371.2 515.0,357.9" class="wheel"/>
+<polygon points="730.4,129.1 748.0,135.5 731.1,181.8 713.5,175.4" class="wheel"/>
+<line x1="39.5" y1="477.3" x2="596.5" y2="328.0" class="centre"/>
+<line x1="453.7" y1="366.3" x2="788.3" y2="31.7" class="centre"/>
+<path d="M 239.5 423.7 L 357.8 423.7 A 118.3 118.3 0 0 0 353.7 393.1 Z" class="sector"/>
+<path d="M 357.8 423.7 A 118.3 118.3 0 0 0 353.7 393.1" class="ang"/>
+<text x="373.8" y="413.0" class="angle" text-anchor="start">θ</text>
+<path d="M 453.7 366.3 L 506.1 352.3 A 54.2 54.2 0 0 0 492.0 328.0 Z" class="sector"/>
+<path d="M 506.1 352.3 A 54.2 54.2 0 0 0 492.0 328.0" class="ang"/>
+<text x="485.7" y="354.8" class="angle" text-anchor="middle">ϕ</text>
+<line x1="730.8" y1="155.5" x2="814.4" y2="71.8" class="centre"/>
+<line x1="730.8" y1="155.5" x2="771.2" y2="44.3" class="centre"/>
+<path d="M 730.8 155.5 L 800.5 85.8 A 98.6 98.6 0 0 0 764.5 62.8 Z" class="sector"/>
+<path d="M 800.5 85.8 A 98.6 98.6 0 0 0 764.5 62.8" class="ang"/>
+<text x="794.3" y="62.7" class="angle" text-anchor="start">δ</text>
+<circle cx="239.5" cy="423.7" r="3.2" class="axle"/>
+<circle cx="506.0" cy="314.0" r="3.2" class="axle"/>
+<circle cx="697.6" cy="122.4" r="3.2" class="axle"/>
+<circle cx="453.7" cy="366.3" r="5.5" class="hitch"/>
+<line x1="436.3" y1="244.3" x2="627.9" y2="52.7" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<line x1="443.2" y1="251.3" x2="429.3" y2="237.4" class="dim"/>
+<line x1="634.9" y1="59.6" x2="621.0" y2="45.7" class="dim"/>
+<text x="517.5" y="138.9" class="dimlbl" text-anchor="middle">L<tspan class='sub' dy='4'>0</tspan></text>
+<line x1="384.0" y1="296.6" x2="436.3" y2="244.3" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<line x1="391.0" y1="303.6" x2="377.0" y2="289.6" class="dim"/>
+<line x1="443.2" y1="251.3" x2="429.3" y2="237.4" class="dim"/>
+<text x="395.5" y="260.8" class="dimlbl" text-anchor="middle">M</text>
+<line x1="214.0" y1="328.5" x2="428.2" y2="271.1" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<line x1="216.5" y1="338.0" x2="211.4" y2="319.0" class="dim"/>
+<line x1="430.7" y1="280.6" x2="425.6" y2="261.6" class="dim"/>
+<text x="315.7" y="284.8" class="dimlbl" text-anchor="middle">L<tspan class='sub' dy='4'>1</tspan></text>
+<text x="591.4" y="203.3" class="name" text-anchor="middle">truck</text>
+<text x="171.8" y="424.9" class="name" text-anchor="middle">trailer</text>
+<text x="245.2" y="453.1" class="small" text-anchor="middle">trailer axle (p<tspan class='sub' dy='4'>x</tspan>, p<tspan class='sub' dy='4'>y</tspan>)</text>
+<line x1="506.0" y1="314.0" x2="609.1" y2="323.0" class="leader"/>
+<text x="618.9" y="328.9" class="small" text-anchor="start">rear axle</text>
+<line x1="697.6" y1="122.4" x2="706.7" y2="225.5" class="leader"/>
+<text x="707.5" y="240.3" class="small" text-anchor="start">front axle</text>
+<text x="419.0" y="358.7" class="lbl" text-anchor="end">hitch</text>
+</svg>

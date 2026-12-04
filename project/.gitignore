@@ -1,0 +1,8 @@
+# Recordings, plots and submissions
+runs/
+plots/
+submission_group*.zip
+
+# Package build output
+build/
+*.egg-info/

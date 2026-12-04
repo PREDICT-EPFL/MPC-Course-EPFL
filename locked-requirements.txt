@@ -383,7 +383,7 @@ pillow==13.0.0
     #   matplotlib
     #   pyvista
     #   trame-rca
-piqp==0.8.0
+piqp==0.8.1
     # via
     #   -r requirements.txt
     #   mpt4py
@@ -460,7 +460,7 @@ pyvista-validation==0.2.2
     # via pyvista
 pyvista-zstd==0.8.0
     # via pyvista
-pywinpty==3.1.2 ; os_name == 'nt' and sys_platform != 'darwin'
+pywinpty==3.1.2 ; os_name == 'nt'
     # via
     #   jupyter-server
     #   jupyter-server-terminals
